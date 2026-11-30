@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cuánto cuesta un psicólogo online en España | Raquel Psicología Online</title><meta name="description" content="Qué influye en el precio de la terapia online y cómo comparar tarifas. Consulta de Raquel Martínez García: 70 € por sesión de 75 minutos."><link rel="canonical" href="https://raquelpsicologiaonline.es/cuanto-cuesta-psicologo-online.html">
+<meta property="og:type" content="article"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Raquel Psicología Online"><meta property="og:title" content="Cuánto cuesta un psicólogo online en España | Raquel Psicología Online"><meta property="og:description" content="Qué influye en el precio de la terapia online y cómo comparar tarifas. Consulta de Raquel Martínez García: 70 € por sesión de 75 minutos."><meta property="og:url" content="https://raquelpsicologiaonline.es/cuanto-cuesta-psicologo-online.html"><meta property="og:image" content="https://raquelpsicologiaonline.es/raquel-foto.png"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://raquelpsicologiaonline.es/#website",
+      "url": "https://raquelpsicologiaonline.es/",
+      "name": "Raquel Martínez García · Psicología online",
+      "inLanguage": "es"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://raquelpsicologiaonline.es/cuanto-cuesta-psicologo-online.html#ruta",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://raquelpsicologiaonline.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://raquelpsicologiaonline.es/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cuánto cuesta un psicólogo online en España",
+          "item": "https://raquelpsicologiaonline.es/cuanto-cuesta-psicologo-online.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://raquelpsicologiaonline.es/cuanto-cuesta-psicologo-online.html#pagina",
+      "url": "https://raquelpsicologiaonline.es/cuanto-cuesta-psicologo-online.html",
+      "name": "Cuánto cuesta un psicólogo online en España",
+      "description": "Qué influye en el precio de la terapia online y cómo comparar tarifas. Consulta de Raquel Martínez García: 70 € por sesión de 75 minutos.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://raquelpsicologiaonline.es/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://raquelpsicologiaonline.es/cuanto-cuesta-psicologo-online.html#ruta"
+      },
+      "mainEntity": {
+        "@id": "https://raquelpsicologiaonline.es/cuanto-cuesta-psicologo-online.html#articulo"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://raquelpsicologiaonline.es/cuanto-cuesta-psicologo-online.html#articulo",
+      "headline": "Cuánto cuesta un psicólogo online en España",
+      "description": "Qué influye en el precio de la terapia online y cómo comparar tarifas. Consulta de Raquel Martínez García: 70 € por sesión de 75 minutos.",
+      "inLanguage": "es",
+      "mainEntityOfPage": {
+        "@id": "https://raquelpsicologiaonline.es/cuanto-cuesta-psicologo-online.html#pagina"
+      },
+      "url": "https://raquelpsicologiaonline.es/cuanto-cuesta-psicologo-online.html",
+      "citation": []
+    }
+  ]
+}</script>
+<style>*{box-sizing:border-box} :root{--dark:#294743;--text:#526762;--aqua:#8fc9bf;--ink:#316c62;--mint:#edf9f5;--line:#d5e8e2;--white:#fff} html{scroll-behavior:smooth} body{margin:0;background:#fbfffd;color:var(--dark);font:17px/1.75 "DM Sans",system-ui,sans-serif} a{color:var(--ink);text-underline-offset:4px} a:focus-visible,button:focus-visible{outline:3px solid #316c62;outline-offset:4px} header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10} nav{max-width:1250px;margin:auto;padding:17px 32px;display:flex;align-items:center;justify-content:space-between;gap:18px} .logo{color:var(--dark);text-decoration:none;line-height:1.15;display:flex;flex-direction:column;white-space:nowrap} .logo strong{font-size:18px;letter-spacing:1px}.logo span{font-size:10px;letter-spacing:3px;margin-top:5px;color:var(--ink)} .navlinks{display:flex;gap:24px;align-items:center;flex-wrap:wrap;font-size:14px}.navlinks a{text-decoration:none}.navlinks a:hover,.navlinks a[aria-current]{text-decoration:underline} .navlinks .button{padding:9px 18px;font-size:14px} .hero{background:linear-gradient(125deg,#edf9f5,#e9f6f8);padding:56px 24px 64px;text-align:center}.hero p{max-width:710px;margin:12px auto;color:var(--text)} .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:2px;color:var(--ink);font-weight:700} h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.24;margin:0 0 16px} h1{font-size:clamp(34px,5vw,58px);max-width:900px;margin:12px auto 20px} h2{font-size:clamp(25px,3vw,34px)} h3{font-size:25px} .wrap{max-width:1110px;margin:auto;padding:40px 24px 64px}.crumb{font-size:14px;margin-bottom:26px;color:var(--text)} .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.tile{border:1px solid var(--line);border-radius:24px;padding:30px;background:#fff;box-shadow:0 8px 26px #29474308;display:flex;flex-direction:column;align-items:flex-start}.tile h2{font-size:28px}.tile p{color:var(--text);margin:0 0 20px}.tile a:last-child{margin-top:auto;font-weight:700} article.content{max-width:780px;margin:auto} article.content section{margin:36px 0} p,li{color:var(--text)} .content p{margin:0 0 17px}.content ul{padding-left:24px}.content li{margin:8px 0}.price{border:1px solid var(--line);background:var(--mint);border-radius:20px;text-align:center;padding:26px;display:grid;gap:3px;margin-bottom:20px}.price strong{font:600 52px/1.3 Georgia,serif;color:var(--dark)} .cta{margin:42px auto 0;border-radius:26px;padding:35px;background:var(--mint);text-align:center;max-width:900px}.cta p{max-width:620px;margin:12px auto 20px}.button{display:inline-block;border-radius:100px;padding:13px 22px;background:var(--ink);color:#fff;text-decoration:none;font-size:15px;font-weight:600}.button:hover{background:#294743}.related{margin-top:42px}.related ul{padding-left:24px}.sources{border-top:1px solid var(--line);font-size:15px}.sources h2{font-size:25px}.notice{font-size:14px;border-top:1px solid var(--line);padding-top:16px;margin-top:30px}footer{background:var(--dark);padding:35px 24px;color:#fff}footer .foot{max-width:1100px;margin:auto;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}footer a,footer p{color:#e0f0eb}footer p{margin:0;font-size:14px}.skip{position:absolute;left:8px;top:-100px;background:#fff;padding:8px;z-index:20}.skip:focus{top:8px}@media(max-width:750px){nav{padding:14px 20px;align-items:flex-start;flex-direction:column;gap:10px}.navlinks{gap:12px 18px}.hero{padding:34px 20px 42px}.wrap{padding:30px 20px 48px}.cards{grid-template-columns:1fr}.tile,.cta{padding:24px}header{position:static}}</style></head><body><a class="skip" href="#contenido">Saltar al contenido</a><header><nav aria-label="Navegación principal"><a class="logo" href="/"><strong>Raquel Martínez</strong><span>PSICÓLOGA</span></a><div class="navlinks"><a href="/">Inicio</a><a href="/#sobre-mi">Sobre mí</a><a href="/#especialidades">Especialidades</a><a href="/#tarifas">Tarifas</a><a href="/blog.html">Blog</a><a class="button" href="/#contacto">Contacto</a></div></nav></header><main id="contenido"><div class="hero"><span class="eyebrow">Tarifas</span><h1>Cuánto cuesta un psicólogo online en España</h1><p>El precio de una sesión de psicología online en España depende de la consulta y del tipo de atención. Para comparar ofertas conviene mirar algo más que el importe: la duración, quién presta el servicio y qué condiciones tiene.</p></div><div class="wrap"><div class="crumb"><a href="/">Inicio</a> / <a href="/blog.html">Blog</a> / Tarifas</div><article class="content"><section><h2>Precio de la consulta de Raquel Martínez García</h2><div class="price"><span>Sesión individual o de pareja</span><strong>70 €</strong><span>75 minutos · Por videollamada</span><a href="/#tarifas">Consultar tarifas y condiciones →</a></div><p>Estos son los importes anunciados en la web de la consulta, no una media del mercado español. Comprueba las condiciones vigentes antes de reservar.</p></section><section><h2>Por qué pueden variar los precios entre consultas</h2><p>La duración de la cita, el tipo de terapia, la experiencia profesional y los servicios incluidos pueden ser diferentes. Una sesión más larga no es necesariamente mejor, ni una tarifa más elevada garantiza un tratamiento más eficaz.</p><p>En las plataformas también puede haber suscripciones o bonos. Revisa si exigen un compromiso mínimo, si la primera entrevista tiene otro precio y qué sucede si necesitas cambiar de profesional.</p></section><section><h2>Qué preguntas hacer antes de contratar</h2><ul><li>¿La primera sesión cuesta lo mismo que las siguientes?</li><li>¿La tarifa es por sesión o por persona en terapia de pareja?</li><li>¿Qué duración tiene cada cita?</li><li>¿Cómo se gestionan los cambios y las cancelaciones?</li><li>¿Qué sucede si la videollamada se interrumpe?</li></ul><p>Si necesitas factura o un documento para un seguro, pregunta si está disponible y qué requisitos existen.</p></section><section><h2>Cuánto puede costar un proceso de terapia</h2><p>No es posible determinar de antemano el número de sesiones que necesitará una persona. La frecuencia y duración se acuerdan según la evaluación, los objetivos y la evolución.</p><p>Para hacer un presupuesto, a la tarifa actual de 70 €, dos sesiones costarían 140 € y cuatro sesiones 280 €. Son ejemplos de cálculo, no una recomendación de frecuencia ni un presupuesto cerrado.</p></section><section><h2>Cómo decidir si una consulta encaja contigo</h2><p>Si estás comparando psicólogos online, ten en cuenta la cualificación, la experiencia con tu motivo de consulta y la posibilidad de establecer una relación de trabajo cómoda. Puedes leer <a href="/como-elegir-psicologo-online.html">cómo elegir un profesional</a> y conocer la <a href="/primera-sesion-psicologia-online.html">primera sesión de terapia online</a>.</p></section><section class="sources"><h2>Información de tarifas</h2><p>Fuente: <a href="/#tarifas">tarifas publicadas por la consulta</a>. No se ha estimado un precio medio nacional.</p></section><p class="notice">Contenido informativo general. No sustituye una evaluación psicológica individual.</p><section class="related"><h2>También te puede interesar</h2><ul><li><a href="/como-elegir-psicologo-online.html">Cómo elegir un psicólogo online: qué conviene comprobar</a></li><li><a href="/es-eficaz-terapia-psicologica-online.html">¿Es eficaz la terapia psicológica online?</a></li><li><a href="/primera-sesion-psicologia-online.html">Cómo es la primera sesión con un psicólogo online</a></li></ul></section></article><aside class="cta"><span class="eyebrow">Raquel Psicología Online</span><h2>¿Quieres valorar si la terapia online encaja contigo?</h2><p>Conoce la consulta de Raquel Martínez García, las especialidades, la forma de trabajo y las condiciones de reserva.</p><a class="button" href="/#contacto">Solicitar información</a> <a href="/">Conocer la consulta de psicología online</a></aside></div></main><footer><div class="foot"><div><strong>Raquel Martínez García</strong><p>Psicóloga · MU-02816 · Consulta online</p></div><div><a href="/">Inicio</a> · <a href="/blog.html">Blog</a> · <a href="/#contacto">Contacto</a><p>© Raquel Martínez García</p></div></div></footer></body></html>

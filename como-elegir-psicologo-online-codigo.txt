@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cómo elegir un psicólogo online: qué conviene comprobar | Raquel Psicología Online</title><meta name="description" content="Qué valorar antes de elegir un psicólogo online: cualificación, experiencia, privacidad, método, tarifas y confianza en la primera sesión."><link rel="canonical" href="https://raquelpsicologiaonline.es/como-elegir-psicologo-online.html">
+<meta property="og:type" content="article"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Raquel Psicología Online"><meta property="og:title" content="Cómo elegir un psicólogo online: qué conviene comprobar | Raquel Psicología Online"><meta property="og:description" content="Qué valorar antes de elegir un psicólogo online: cualificación, experiencia, privacidad, método, tarifas y confianza en la primera sesión."><meta property="og:url" content="https://raquelpsicologiaonline.es/como-elegir-psicologo-online.html"><meta property="og:image" content="https://raquelpsicologiaonline.es/raquel-foto.png"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://raquelpsicologiaonline.es/#website",
+      "url": "https://raquelpsicologiaonline.es/",
+      "name": "Raquel Martínez García · Psicología online",
+      "inLanguage": "es"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://raquelpsicologiaonline.es/como-elegir-psicologo-online.html#ruta",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://raquelpsicologiaonline.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://raquelpsicologiaonline.es/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cómo elegir un psicólogo online: qué conviene comprobar",
+          "item": "https://raquelpsicologiaonline.es/como-elegir-psicologo-online.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://raquelpsicologiaonline.es/como-elegir-psicologo-online.html#pagina",
+      "url": "https://raquelpsicologiaonline.es/como-elegir-psicologo-online.html",
+      "name": "Cómo elegir un psicólogo online: qué conviene comprobar",
+      "description": "Qué valorar antes de elegir un psicólogo online: cualificación, experiencia, privacidad, método, tarifas y confianza en la primera sesión.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://raquelpsicologiaonline.es/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://raquelpsicologiaonline.es/como-elegir-psicologo-online.html#ruta"
+      },
+      "mainEntity": {
+        "@id": "https://raquelpsicologiaonline.es/como-elegir-psicologo-online.html#articulo"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://raquelpsicologiaonline.es/como-elegir-psicologo-online.html#articulo",
+      "headline": "Cómo elegir un psicólogo online: qué conviene comprobar",
+      "description": "Qué valorar antes de elegir un psicólogo online: cualificación, experiencia, privacidad, método, tarifas y confianza en la primera sesión.",
+      "inLanguage": "es",
+      "mainEntityOfPage": {
+        "@id": "https://raquelpsicologiaonline.es/como-elegir-psicologo-online.html#pagina"
+      },
+      "url": "https://raquelpsicologiaonline.es/como-elegir-psicologo-online.html",
+      "citation": [
+        "https://www.cop.es/GuiaNNT/cap8.html",
+        "https://www.cop.es/GuiaNNT/cap9.html"
+      ]
+    }
+  ]
+}</script>
+<style>*{box-sizing:border-box} :root{--dark:#294743;--text:#526762;--aqua:#8fc9bf;--ink:#316c62;--mint:#edf9f5;--line:#d5e8e2;--white:#fff} html{scroll-behavior:smooth} body{margin:0;background:#fbfffd;color:var(--dark);font:17px/1.75 "DM Sans",system-ui,sans-serif} a{color:var(--ink);text-underline-offset:4px} a:focus-visible,button:focus-visible{outline:3px solid #316c62;outline-offset:4px} header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10} nav{max-width:1250px;margin:auto;padding:17px 32px;display:flex;align-items:center;justify-content:space-between;gap:18px} .logo{color:var(--dark);text-decoration:none;line-height:1.15;display:flex;flex-direction:column;white-space:nowrap} .logo strong{font-size:18px;letter-spacing:1px}.logo span{font-size:10px;letter-spacing:3px;margin-top:5px;color:var(--ink)} .navlinks{display:flex;gap:24px;align-items:center;flex-wrap:wrap;font-size:14px}.navlinks a{text-decoration:none}.navlinks a:hover,.navlinks a[aria-current]{text-decoration:underline} .navlinks .button{padding:9px 18px;font-size:14px} .hero{background:linear-gradient(125deg,#edf9f5,#e9f6f8);padding:56px 24px 64px;text-align:center}.hero p{max-width:710px;margin:12px auto;color:var(--text)} .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:2px;color:var(--ink);font-weight:700} h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.24;margin:0 0 16px} h1{font-size:clamp(34px,5vw,58px);max-width:900px;margin:12px auto 20px} h2{font-size:clamp(25px,3vw,34px)} h3{font-size:25px} .wrap{max-width:1110px;margin:auto;padding:40px 24px 64px}.crumb{font-size:14px;margin-bottom:26px;color:var(--text)} .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.tile{border:1px solid var(--line);border-radius:24px;padding:30px;background:#fff;box-shadow:0 8px 26px #29474308;display:flex;flex-direction:column;align-items:flex-start}.tile h2{font-size:28px}.tile p{color:var(--text);margin:0 0 20px}.tile a:last-child{margin-top:auto;font-weight:700} article.content{max-width:780px;margin:auto} article.content section{margin:36px 0} p,li{color:var(--text)} .content p{margin:0 0 17px}.content ul{padding-left:24px}.content li{margin:8px 0}.price{border:1px solid var(--line);background:var(--mint);border-radius:20px;text-align:center;padding:26px;display:grid;gap:3px;margin-bottom:20px}.price strong{font:600 52px/1.3 Georgia,serif;color:var(--dark)} .cta{margin:42px auto 0;border-radius:26px;padding:35px;background:var(--mint);text-align:center;max-width:900px}.cta p{max-width:620px;margin:12px auto 20px}.button{display:inline-block;border-radius:100px;padding:13px 22px;background:var(--ink);color:#fff;text-decoration:none;font-size:15px;font-weight:600}.button:hover{background:#294743}.related{margin-top:42px}.related ul{padding-left:24px}.sources{border-top:1px solid var(--line);font-size:15px}.sources h2{font-size:25px}.notice{font-size:14px;border-top:1px solid var(--line);padding-top:16px;margin-top:30px}footer{background:var(--dark);padding:35px 24px;color:#fff}footer .foot{max-width:1100px;margin:auto;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}footer a,footer p{color:#e0f0eb}footer p{margin:0;font-size:14px}.skip{position:absolute;left:8px;top:-100px;background:#fff;padding:8px;z-index:20}.skip:focus{top:8px}@media(max-width:750px){nav{padding:14px 20px;align-items:flex-start;flex-direction:column;gap:10px}.navlinks{gap:12px 18px}.hero{padding:34px 20px 42px}.wrap{padding:30px 20px 48px}.cards{grid-template-columns:1fr}.tile,.cta{padding:24px}header{position:static}}</style></head><body><a class="skip" href="#contenido">Saltar al contenido</a><header><nav aria-label="Navegación principal"><a class="logo" href="/"><strong>Raquel Martínez</strong><span>PSICÓLOGA</span></a><div class="navlinks"><a href="/">Inicio</a><a href="/#sobre-mi">Sobre mí</a><a href="/#especialidades">Especialidades</a><a href="/#tarifas">Tarifas</a><a href="/blog.html">Blog</a><a class="button" href="/#contacto">Contacto</a></div></nav></header><main id="contenido"><div class="hero"><span class="eyebrow">Orientación</span><h1>Cómo elegir un psicólogo online: qué conviene comprobar</h1><p>Buscar psicólogos online puede generar dudas: hay muchas opciones, distintos enfoques y precios. Antes de reservar, merece la pena comprobar quién te atenderá y si su forma de trabajar encaja con tus necesidades.</p></div><div class="wrap"><div class="crumb"><a href="/">Inicio</a> / <a href="/blog.html">Blog</a> / Orientación</div><article class="content"><section><h2>Comprueba la formación y la colegiación</h2><p>Identifica a la persona que te atenderá y pregunta por su formación, colegiación y habilitación para la actividad sanitaria que ofrece. Puedes consultar el colegio profesional correspondiente. Que alguien se anuncie como terapeuta no basta para conocer sus competencias.</p><p>En esta consulta, la profesional que figura en la web es Raquel Martínez García, psicóloga colegiada MU-02816. Puedes consultar su <a href="/#sobre-mi">perfil profesional</a> y aclarar directamente cualquier duda sobre su formación o experiencia.</p></section><section><h2>Busca experiencia relacionada con tu motivo de consulta</h2><p>No necesitas llegar con un diagnóstico. Basta con explicar qué te preocupa y preguntar si la profesional trabaja habitualmente con dificultades de ese tipo. Por ejemplo, la <a href="/terapia-ansiedad-online.html">ansiedad</a>, el <a href="/terapia-toc-online.html">TOC</a> o las <a href="/terapia-pareja-online.html">dificultades de pareja</a> pueden requerir formas de evaluación e intervención distintas.</p><p>Pregunta cómo se plantean los objetivos y cómo se revisarán los avances. Desconfía de las garantías de curación o de un número fijo de sesiones sin evaluación previa.</p></section><section><h2>Aclara las condiciones prácticas antes de reservar</h2><ul><li>Duración y precio de la sesión, así como condiciones de cambios y cancelaciones.</li><li>Herramienta de videollamada, privacidad y tratamiento de datos.</li><li>Qué ocurre si falla la conexión o si necesitas ayuda fuera de sesión.</li><li>Si la atención online resulta apropiada para tu situación.</li></ul><p>La información debe ser comprensible antes de empezar. Puedes consultar también nuestra guía sobre <a href="/cuanto-cuesta-psicologo-online.html">precios de psicología online</a>.</p></section><section><h2>Valora cómo te sientes en el primer encuentro</h2><p>La primera sesión es una oportunidad para comprobar si puedes hablar con suficiente confianza y si entiendes la propuesta profesional. No es necesario contarlo todo de golpe. Si algo no te queda claro, pregunta; si el encaje no es bueno, puedes solicitar otra opinión.</p><p>Conoce <a href="/primera-sesion-psicologia-online.html">cómo suele desarrollarse una primera sesión online</a> antes de decidir.</p></section><section class="sources"><h2>Fuentes y lecturas recomendadas</h2><ul><li><a href="https://www.cop.es/GuiaNNT/cap8.html">Consejo General de la Psicología de España: guía básica de tecnologías, capítulo de telepsicología</a></li><li><a href="https://www.cop.es/GuiaNNT/cap9.html">Consejo General de la Psicología de España: ética y uso de tecnologías</a></li></ul></section><p class="notice">Contenido informativo general. No sustituye una evaluación psicológica individual.</p><section class="related"><h2>También te puede interesar</h2><ul><li><a href="/cuanto-cuesta-psicologo-online.html">Cuánto cuesta un psicólogo online en España</a></li><li><a href="/es-eficaz-terapia-psicologica-online.html">¿Es eficaz la terapia psicológica online?</a></li><li><a href="/primera-sesion-psicologia-online.html">Cómo es la primera sesión con un psicólogo online</a></li></ul></section></article><aside class="cta"><span class="eyebrow">Raquel Psicología Online</span><h2>¿Quieres valorar si la terapia online encaja contigo?</h2><p>Conoce la consulta de Raquel Martínez García, las especialidades, la forma de trabajo y las condiciones de reserva.</p><a class="button" href="/#contacto">Solicitar información</a> <a href="/">Conocer la consulta de psicología online</a></aside></div></main><footer><div class="foot"><div><strong>Raquel Martínez García</strong><p>Psicóloga · MU-02816 · Consulta online</p></div><div><a href="/">Inicio</a> · <a href="/blog.html">Blog</a> · <a href="/#contacto">Contacto</a><p>© Raquel Martínez García</p></div></div></footer></body></html>
